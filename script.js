@@ -13,7 +13,7 @@ const animationText = [
     "Web Developer",
     "UI/UX Designer",
     "App Developer",
-    "Problem Solver"
+    "Ethical hacker"
 ];
 let animIndex = 0, charIndex = 0, isDeleting = false;
 const animElem = document.querySelector('.animation');
