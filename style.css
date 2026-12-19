@@ -7,8 +7,8 @@
 body {
     margin: 0;
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: linear-gradient(135deg, #232526 0%, #485563 40%, #007bff 100%);
-    color: #fff;
+    background: #0b1120;
+    color: #06b6d4;
     scroll-behavior: smooth;
 }
 
@@ -16,7 +16,7 @@ body {
 #header {
     min-height: 80vh;
     /* subtle, professional blue gradient */
-    background: linear-gradient(135deg, #071022 0%, #0f2b4a 60%, #08335a 100%);
+    background:#0b1120;
     display: flex;
     align-items: center;
 }
@@ -30,7 +30,7 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 12px 40px;
-    background: rgba(34,37,38,0.97);
+    background: rgba(7, 10, 10, 0.97);
     z-index: 1000;
     box-shadow: 0 2px 12px rgba(0,0,0,0.10);
 }
@@ -39,12 +39,12 @@ nav {
     display: block;
     height: 70px;
     margin-right: 20px;
-    filter: brightness(1.3) drop-shadow(0 0 12px #007bff);
+    filter: brightness(1.3) drop-shadow(0 0 12px #06b6d6);
     transition: filter 0.4s, transform 0.3s;
 }
 
 .logo:hover {
-    filter: brightness(1.6) drop-shadow(0 0 24px #007bff);
+    filter: brightness(1.6) drop-shadow(0 0 24px #06b6d4);
     transform: scale(1.08) rotate(-2deg);
 }
 
@@ -57,7 +57,7 @@ nav ul {
 }
 
 nav ul li a {
-    color: #fff;
+    color: #06b6d4;
     text-decoration: none;
     font-weight: 500;
     font-size: 18px;
@@ -68,8 +68,8 @@ nav ul li a {
 
 nav ul li a:hover,
 nav ul li a.active {
-    background: #485563;
-    color: #007bff;
+    background: #0b1120;
+    color: #3b82f6;
 }
 
 .logo {
@@ -88,16 +88,16 @@ nav ul li a.active {
     font-size: 48px;
     font-weight: bold;
     margin: 0;
-    color: #fff;
+    color: #06b6d4;
     text-shadow: 2px 2px 8px #232526;
 }
 .header-text span {
-    color: #007bff;
+    color: #43c3cc;
     text-shadow: 2px 2px 8px #232526;
 }
 .animation {
     font-size: 22px;
-    color: #007bff;
+    color: #2e7581;
     min-height: 28px;
     margin-bottom: 10px;
     font-weight: 500;
@@ -140,7 +140,7 @@ nav ul li a.active {
 }
 .about-col-2 {
     flex: 1;
-    background: rgba(40,44,52,0.92);
+    background:#0b1120;
     border-radius: 16px;
     padding: 30px;
     box-shadow: 0 4px 24px rgba(0,123,255,0.10);
@@ -155,7 +155,7 @@ nav ul li a.active {
 
 .sub-title {
     font-size: 32px;
-    color: #007bff;
+    color: #06b6d4;
     margin-bottom: 18px;
     letter-spacing: 1px;
 }
@@ -172,15 +172,15 @@ nav ul li a.active {
     padding-bottom: 6px;
     border-bottom: 2px solid transparent;
     transition: border-color 0.3s, color 0.3s, background 0.3s;
-    color: #007bff;
+    color: #06b6d4;
     background: none;
     border-radius: 4px 4px 0 0;
 }
 
 .tab-links.active-link {
-    color: #fff;
-    background: #007bff;
-    border-bottom: 2px solid #007bff;
+    color: #06b6d4;
+    background: #0b1120;
+    border-bottom: 2px solid #0b1120;
 }
 
 .tab-contents {
@@ -206,7 +206,7 @@ nav ul li a.active {
 }
 
 .tab-contents ul li span {
-    color: #aaa;
+    color: #06b6d4;
     font-size: 15px;
     margin-left: 8px;
 }
@@ -227,7 +227,7 @@ nav ul li a.active {
 }
 .services-list div i{
     font-size: 38px;
-    color: #007bff;
+    color: #06b6d4;
     margin-bottom: 18px;
     transition: color 0.3s, transform 0.3s;
 }
@@ -236,18 +236,18 @@ nav ul li a.active {
     margin-bottom: 10px;
 }
 .services-list div a{
-    color: #007bff;
+    color: #06b6d4;
     text-decoration: underline;
     font-size: 15px;
     transition: color 0.3s;
 }
 .services-list div a:hover{
-    color: #fff;
+    color: #06b6d4;
 }
 .services-list div:hover{
     transform: translateY(-8px) scale(1.05);
     box-shadow: 0 8px 32px rgba(0,123,255,0.18);
-    background: linear-gradient(120deg, #007bff 0%, #485563 100%);
+    background: linear-gradient(120deg, #06b6d4 0%, #485563 100%);
     color: #fff;
 }
 .services-list div:hover i {
@@ -290,7 +290,7 @@ nav ul li a.active {
     background: linear-gradient(180deg,rgba(0,123,255,0.8) 0%,rgba(8,8,8,0.95) 100%);
     border-radius: 0 0 15px 15px;
     overflow: hidden;
-    color: #fff;
+    color: #06b6d4;
     transition: height 0.5s;
     padding: 0 20px;
     display: flex;
@@ -304,15 +304,15 @@ nav ul li a.active {
 .layer h1{
     font-size: 22px;
     margin-bottom: 10px;
-    color: #fff;
+    color: #06b6d4;
 }
 .layer p{
     font-size: 15px;
     margin-bottom: 15px;
 }
 .layer a{
-    color: #fff;
-    background: #007bff;
+    color: #06b6d4;
+    background: #0b1120;
     padding: 8px 16px;
     border-radius: 6px;
     text-decoration: none;
@@ -321,8 +321,8 @@ nav ul li a.active {
     transition: background 0.3s;
 }
 .layer a:hover{
-    background: #fff;
-    color: #007bff;
+    background: #0b1120;
+    color: #06b6d4;
 }
 .header-buttons {
     display: flex;
@@ -338,21 +338,21 @@ nav ul li a.active {
     font-weight: 600;
     border-radius: 8px;
     text-decoration: none;
-    background: #007bff;
-    color: #fff;
+    background: #06b6d4;
+    color: #0b1120;
     box-shadow: 0 2px 8px rgba(0,123,255,0.12);
     transition: background 0.3s, color 0.3s, transform 0.2s;
 }
 
 .btn-hireme:hover,
 .btn-callme:hover {
-    background: #fff;
-    color: #007bff;
+    background: #0b1120;
+    color: #06b6d4;
     transform: translateY(-2px) scale(1.04);
 }
 .btn-downloadcv {
-    background: linear-gradient(90deg, #28a745 60%, #007bff 100%);
-    color: #fff;
+    background: #0b1120;
+    color: #06b6d4;
     border: none;
     border-radius: 8px;
     padding: 12px 28px;
@@ -383,12 +383,12 @@ nav ul li a.active {
     background: #181818;
 }
 ::-webkit-scrollbar-thumb {
-    background: #007bff;
+    background: #06b6d4;
     border-radius: 8px;
 }
 /* Contact Section */
 #contact {
-    background: linear-gradient(120deg, #232526 0%, #007bff 100%);
+    background: linear-gradient(120deg, #232526 0%, #06b6d4 100%);
     padding: 60px 0;
 }
 .contact-container {
@@ -401,7 +401,7 @@ nav ul li a.active {
     text-align: center;
 }
 .contact-container h2 {
-    color: #007bff;
+    color: #06b6d4;
     margin-bottom: 20px;
     font-size: 28px;
 }
@@ -422,11 +422,11 @@ nav ul li a.active {
 }
 .contact-container input:focus,
 .contact-container textarea:focus {
-    outline: 2px solid #007bff;
+    outline: 2px solid #06b6d4;
 }
 .contact-container button {
-    background: #007bff;
-    color: #fff;
+    background: #0b1120;
+    color:#06b6d4;
     border: none;
     padding: 12px;
     border-radius: 8px;
@@ -435,17 +435,17 @@ nav ul li a.active {
     transition: background 0.3s;
 }
 .contact-container button:hover {
-    background: #fff;
-    color: #007bff;
-    border: 2px solid #007bff;
+    background: #0b1120;
+    color: #06b6d4;
+    border: 2px solid #06b6d4;
 }
 
 /* Footer */
 footer {
-    background: #232526;
+    background: #0b1120;
     padding: 28px 0 16px 0;
     text-align: center;
-    color: #fff;
+    color: #06b6d4;
     margin-top: 40px;
 }
 
@@ -462,13 +462,13 @@ footer {
 }
 
 .footer-social a {
-    color: #007bff;
+    color: #06b6d4;
     font-size: 26px;
     transition: color 0.3s, transform 0.3s;
 }
 
 .footer-social a:hover {
-    color: #fff;
+    color: #06b6d4;
     transform: scale(1.15) rotate(-6deg);
 }
 
@@ -488,7 +488,7 @@ footer {
 
 /* Modal content box */
 .modal-content {
-    background: linear-gradient(135deg, #232526 0%, #007bff 100%);
+    background: linear-gradient(135deg, #232526 0%, #0b1120 100%);
     padding: 36px 28px;
     border-radius: 18px;
     box-shadow: 0 8px 32px rgba(0,123,255,0.18);
@@ -496,7 +496,7 @@ footer {
     width: 100%;
     position: relative;
     text-align: center;
-    color: #fff;
+    color: #06b6d4;
     animation: fadeInModal 0.3s;
 }
 
@@ -512,7 +512,7 @@ footer {
     transition: color 0.2s;
 }
 .close:hover {
-    color: #007bff;
+    color: #06b6d4;
 }
 
 /* PayPal button image styling */

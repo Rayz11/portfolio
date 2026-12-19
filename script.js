@@ -11,7 +11,6 @@ function opentab(tabName) {
 // Animated typing effect for header
 const animationText = [
     "Web Developer",
-    "UI/UX Designer",
     "App Developer",
     "Ethical hacker"
 ];
